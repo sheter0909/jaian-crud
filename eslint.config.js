@@ -8,6 +8,7 @@ export default tseslint.config(
     ignores: ["dist/**", "node_modules/**", "src/generated/**", ".env", "*.sql", "*.md"],
   },
   {
+    files: ["src/**/*"],
     languageOptions: {
       parserOptions: {
         project: true,
